@@ -1,11 +1,8 @@
-# Agenda Fácil — Matriz
+# Agenda Fácil — Studio Beleza.com Dayse Silva
 
-Repositório base (template) do sistema de agendamento online desenvolvido pela **ASD - Agência de Soluções Digitais**.
+Ambiente de demonstração e agendamento online desenvolvido pela **ASD Digital** para estética capilar e cuidados com os cabelos (progressiva, botox, hidratação profunda, cachos e escova).
 
-## Objetivo
-Servir como ponto de partida padronizado para criar novos projetos de clientes de forma rápida e organizada, mantendo a estrutura principal intacta.
-
-## Como usar este template
-1. Clique em **Use this template** > **Create a new repository**.
-2. Dê o nome do novo projeto/cliente ao repositório.
-3. Personalize os dados, cores e informações específicas do cliente.
+## Serviços e Recursos
+- Tabela de serviços, valores e cuidados capilares
+- Agendamento online com confirmação via WhatsApp
+- Painel de gestão para configurar perfil, serviços e horários
